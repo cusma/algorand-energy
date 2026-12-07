@@ -36,6 +36,9 @@ jobs:
           npm ci
 
       - name: Run data fetcher
+        env:
+          # Token that Nodely issued to this project for its panel API
+          NODELY_TOKEN: ${{ secrets.NODELY_TOKEN }}
         run: |
           cd fetcher
           npm run fetch

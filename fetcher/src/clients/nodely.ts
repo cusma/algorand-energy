@@ -1,4 +1,4 @@
-import { ofetch, type FetchContext } from 'ofetch';
+import { FetchError, ofetch, type FetchContext } from 'ofetch';
 import { z } from 'zod';
 
 import {
@@ -14,6 +14,27 @@ import type { GeographicalData } from '../types/geographical.js';
 // https://g.nodely.io/api/v1/catalog describes every panel.
 const NODELY_PANEL_API = 'https://g.nodely.io/api/v1/p';
 const USER_AGENT = 'algorand-energy-fetcher (+https://github.com/cusma/algorand-energy)';
+
+// Since 2026-12-02 the panels answer 401 {"error":"session_required"} to clients without a
+// browser session. Nodely issued this project a dedicated token, sent as a Bearer token.
+function authorization(): string {
+  const token = process.env.NODELY_TOKEN?.trim();
+  if (!token) {
+    throw new Error(
+      'NODELY_TOKEN is not set; the Nodely panel API needs the token that Nodely issued to this project'
+    );
+  }
+  return `Bearer ${token}`;
+}
+
+/** Adds Nodely's reason and a hint to a 401 error; returns any other error unchanged. */
+function explainUnauthorized(panel: string, error: unknown): unknown {
+  if (!(error instanceof FetchError) || error.status !== 401) {
+    return error;
+  }
+  const reason = JSON.stringify(error.data ?? error.statusText).slice(0, 200);
+  return new Error(`Nodely refused panel ${panel} (HTTP 401 ${reason}); check NODELY_TOKEN`);
+}
 
 // Nodely is behind Cloudflare, which returns 520-524 while the origin server is down or slow.
 const RETRY_STATUS_CODES = [408, 429, 500, 502, 503, 504, 520, 521, 522, 523, 524];
@@ -53,10 +74,16 @@ async function fetchPanel<S extends z.ZodObject>(
 ): Promise<z.infer<S>[]> {
   const response = await ofetch(`${NODELY_PANEL_API}/${panel}`, {
     query,
-    headers: { accept: 'application/json', 'user-agent': USER_AGENT },
+    headers: {
+      accept: 'application/json',
+      authorization: authorization(),
+      'user-agent': USER_AGENT,
+    },
     retry: MAX_RETRIES,
     retryDelay: (context) => logRetry(panel, context),
     retryStatusCodes: RETRY_STATUS_CODES,
+  }).catch((error: unknown) => {
+    throw explainUnauthorized(panel, error);
   });
   const { cols, rows } = parsePanelData(panel, panelSchema, response);
   const names = cols.map((col) => col.name);
