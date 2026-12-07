@@ -1,35 +1,11 @@
 {
-  "timestamp": "2026-12-01T18:44:32.826Z",
-  "totalNodes": 2268,
-  "validators": 1437,
+  "timestamp": "2026-12-07T13:59:36.915Z",
+  "totalNodes": 2282,
+  "validators": 1486,
   "relays": 69,
   "archivers": 13,
-  "apiNodes": 749,
+  "apiNodes": 714,
   "historicalData": [
-    {
-      "date": "2025-12-01",
-      "nodeCount": 3148
-    },
-    {
-      "date": "2025-12-02",
-      "nodeCount": 3154
-    },
-    {
-      "date": "2025-12-03",
-      "nodeCount": 3157
-    },
-    {
-      "date": "2025-12-04",
-      "nodeCount": 3163
-    },
-    {
-      "date": "2025-12-05",
-      "nodeCount": 3194
-    },
-    {
-      "date": "2025-12-06",
-      "nodeCount": 3205
-    },
     {
       "date": "2025-12-07",
       "nodeCount": 3214
@@ -1465,6 +1441,30 @@
     {
       "date": "2026-11-30",
       "nodeCount": 2268
+    },
+    {
+      "date": "2026-12-01",
+      "nodeCount": 2268
+    },
+    {
+      "date": "2026-12-02",
+      "nodeCount": 2260
+    },
+    {
+      "date": "2026-12-03",
+      "nodeCount": 2247
+    },
+    {
+      "date": "2026-12-04",
+      "nodeCount": 2259
+    },
+    {
+      "date": "2026-12-05",
+      "nodeCount": 2271
+    },
+    {
+      "date": "2026-12-06",
+      "nodeCount": 2282
     }
   ]
 }
