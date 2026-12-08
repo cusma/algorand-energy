@@ -1,15 +1,11 @@
 {
-  "timestamp": "2026-12-07T13:59:36.915Z",
-  "totalNodes": 2282,
-  "validators": 1486,
+  "timestamp": "2026-12-08T12:52:56.641Z",
+  "totalNodes": 2293,
+  "validators": 1479,
   "relays": 69,
   "archivers": 13,
-  "apiNodes": 714,
+  "apiNodes": 732,
   "historicalData": [
-    {
-      "date": "2025-12-07",
-      "nodeCount": 3214
-    },
     {
       "date": "2025-12-08",
       "nodeCount": 3214
@@ -1465,6 +1461,10 @@
     {
       "date": "2026-12-06",
       "nodeCount": 2282
+    },
+    {
+      "date": "2026-12-07",
+      "nodeCount": 2293
     }
   ]
 }
