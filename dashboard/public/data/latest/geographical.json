@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-09T14:20:41.755Z",
+  "timestamp": "2026-12-10T16:26:04.195Z",
   "nodesByCountry": [
     {
       "countryCode": "US",
-      "nodeCount": 1080
+      "nodeCount": 1015
     },
     {
       "countryCode": "DE",
-      "nodeCount": 293
+      "nodeCount": 291
     },
     {
       "countryCode": "IE",
-      "nodeCount": 140
+      "nodeCount": 135
     },
     {
       "countryCode": "FR",
       "nodeCount": 121
     },
     {
-      "countryCode": "GB",
+      "countryCode": "SG",
       "nodeCount": 86
     },
     {
-      "countryCode": "SG",
-      "nodeCount": 85
+      "countryCode": "GB",
+      "nodeCount": 81
     },
     {
       "countryCode": "CA",
-      "nodeCount": 70
+      "nodeCount": 72
     },
     {
       "countryCode": "NL",
-      "nodeCount": 62
+      "nodeCount": 59
     },
     {
       "countryCode": "FI",
@@ -46,12 +46,12 @@
       "nodeCount": 38
     },
     {
-      "countryCode": "IT",
-      "nodeCount": 35
+      "countryCode": "CH",
+      "nodeCount": 30
     },
     {
-      "countryCode": "CH",
-      "nodeCount": 29
+      "countryCode": "IT",
+      "nodeCount": 30
     },
     {
       "countryCode": "AU",
@@ -59,27 +59,23 @@
     },
     {
       "countryCode": "ES",
-      "nodeCount": 23
+      "nodeCount": 21
     },
     {
       "countryCode": "HK",
-      "nodeCount": 18
+      "nodeCount": 17
     },
     {
       "countryCode": "KR",
       "nodeCount": 16
     },
     {
+      "countryCode": "VN",
+      "nodeCount": 15
+    },
+    {
       "countryCode": "AT",
       "nodeCount": 14
-    },
-    {
-      "countryCode": "PK",
-      "nodeCount": 13
-    },
-    {
-      "countryCode": "VN",
-      "nodeCount": 12
     },
     {
       "countryCode": "BE",
@@ -90,15 +86,19 @@
       "nodeCount": 11
     },
     {
-      "countryCode": "GR",
+      "countryCode": "IN",
       "nodeCount": 11
     },
     {
-      "countryCode": "IN",
+      "countryCode": "PK",
+      "nodeCount": 11
+    },
+    {
+      "countryCode": "PT",
       "nodeCount": 10
     },
     {
-      "countryCode": "MX",
+      "countryCode": "RO",
       "nodeCount": 10
     }
   ],
