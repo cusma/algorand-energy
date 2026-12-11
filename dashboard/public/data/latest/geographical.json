@@ -1,56 +1,56 @@
 {
-  "timestamp": "2026-12-10T16:26:04.195Z",
+  "timestamp": "2026-12-11T17:43:04.302Z",
   "nodesByCountry": [
     {
       "countryCode": "US",
-      "nodeCount": 1015
+      "nodeCount": 999
     },
     {
       "countryCode": "DE",
-      "nodeCount": 291
+      "nodeCount": 288
     },
     {
       "countryCode": "IE",
-      "nodeCount": 135
+      "nodeCount": 131
     },
     {
       "countryCode": "FR",
-      "nodeCount": 121
+      "nodeCount": 120
     },
     {
       "countryCode": "SG",
-      "nodeCount": 86
+      "nodeCount": 88
     },
     {
       "countryCode": "GB",
-      "nodeCount": 81
+      "nodeCount": 79
     },
     {
       "countryCode": "CA",
-      "nodeCount": 72
+      "nodeCount": 73
     },
     {
       "countryCode": "NL",
-      "nodeCount": 59
+      "nodeCount": 60
     },
     {
       "countryCode": "FI",
-      "nodeCount": 57
+      "nodeCount": 58
     },
     {
       "countryCode": "PL",
-      "nodeCount": 44
+      "nodeCount": 45
     },
     {
       "countryCode": "JP",
-      "nodeCount": 38
-    },
-    {
-      "countryCode": "CH",
-      "nodeCount": 30
+      "nodeCount": 39
     },
     {
       "countryCode": "IT",
+      "nodeCount": 31
+    },
+    {
+      "countryCode": "CH",
       "nodeCount": 30
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "countryCode": "ES",
-      "nodeCount": 21
+      "nodeCount": 22
     },
     {
       "countryCode": "HK",
@@ -71,7 +71,7 @@
     },
     {
       "countryCode": "VN",
-      "nodeCount": 15
+      "nodeCount": 16
     },
     {
       "countryCode": "AT",
@@ -86,12 +86,8 @@
       "nodeCount": 11
     },
     {
-      "countryCode": "IN",
-      "nodeCount": 11
-    },
-    {
-      "countryCode": "PK",
-      "nodeCount": 11
+      "countryCode": "GR",
+      "nodeCount": 10
     },
     {
       "countryCode": "PT",
@@ -100,6 +96,10 @@
     {
       "countryCode": "RO",
       "nodeCount": 10
+    },
+    {
+      "countryCode": "IL",
+      "nodeCount": 9
     }
   ],
   "totalCountries": 25,
