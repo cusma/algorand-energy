@@ -1,45 +1,45 @@
 {
-  "timestamp": "2026-12-14T16:56:15.302Z",
+  "timestamp": "2026-12-15T21:16:18.736Z",
   "nodesByCountry": [
     {
       "countryCode": "US",
-      "nodeCount": 1020
+      "nodeCount": 1027
     },
     {
       "countryCode": "DE",
-      "nodeCount": 292
+      "nodeCount": 302
     },
     {
       "countryCode": "IE",
-      "nodeCount": 133
+      "nodeCount": 135
     },
     {
       "countryCode": "FR",
-      "nodeCount": 125
+      "nodeCount": 127
     },
     {
       "countryCode": "SG",
-      "nodeCount": 89
+      "nodeCount": 90
     },
     {
       "countryCode": "GB",
-      "nodeCount": 81
+      "nodeCount": 85
     },
     {
       "countryCode": "CA",
-      "nodeCount": 74
-    },
-    {
-      "countryCode": "FI",
-      "nodeCount": 61
+      "nodeCount": 80
     },
     {
       "countryCode": "NL",
-      "nodeCount": 61
+      "nodeCount": 65
+    },
+    {
+      "countryCode": "FI",
+      "nodeCount": 63
     },
     {
       "countryCode": "PL",
-      "nodeCount": 45
+      "nodeCount": 48
     },
     {
       "countryCode": "JP",
@@ -47,11 +47,11 @@
     },
     {
       "countryCode": "IT",
-      "nodeCount": 34
+      "nodeCount": 35
     },
     {
       "countryCode": "CH",
-      "nodeCount": 30
+      "nodeCount": 29
     },
     {
       "countryCode": "AU",
@@ -63,14 +63,14 @@
     },
     {
       "countryCode": "HK",
-      "nodeCount": 16
-    },
-    {
-      "countryCode": "KR",
-      "nodeCount": 16
+      "nodeCount": 17
     },
     {
       "countryCode": "VN",
+      "nodeCount": 17
+    },
+    {
+      "countryCode": "KR",
       "nodeCount": 16
     },
     {
@@ -78,11 +78,15 @@
       "nodeCount": 14
     },
     {
+      "countryCode": "SE",
+      "nodeCount": 13
+    },
+    {
       "countryCode": "BR",
       "nodeCount": 12
     },
     {
-      "countryCode": "SE",
+      "countryCode": "PK",
       "nodeCount": 12
     },
     {
@@ -94,11 +98,7 @@
       "nodeCount": 10
     },
     {
-      "countryCode": "IN",
-      "nodeCount": 10
-    },
-    {
-      "countryCode": "PK",
+      "countryCode": "PT",
       "nodeCount": 10
     }
   ],
