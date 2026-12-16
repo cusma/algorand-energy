@@ -1,41 +1,41 @@
 {
-  "timestamp": "2026-12-15T21:16:18.736Z",
+  "timestamp": "2026-12-16T13:13:02.555Z",
   "nodesByCountry": [
     {
       "countryCode": "US",
-      "nodeCount": 1027
+      "nodeCount": 1026
     },
     {
       "countryCode": "DE",
-      "nodeCount": 302
+      "nodeCount": 300
     },
     {
       "countryCode": "IE",
-      "nodeCount": 135
+      "nodeCount": 133
     },
     {
       "countryCode": "FR",
-      "nodeCount": 127
+      "nodeCount": 128
     },
     {
       "countryCode": "SG",
       "nodeCount": 90
     },
     {
-      "countryCode": "GB",
-      "nodeCount": 85
+      "countryCode": "CA",
+      "nodeCount": 81
     },
     {
-      "countryCode": "CA",
-      "nodeCount": 80
+      "countryCode": "GB",
+      "nodeCount": 81
     },
     {
       "countryCode": "NL",
-      "nodeCount": 65
+      "nodeCount": 63
     },
     {
       "countryCode": "FI",
-      "nodeCount": 63
+      "nodeCount": 62
     },
     {
       "countryCode": "PL",
@@ -47,11 +47,11 @@
     },
     {
       "countryCode": "IT",
-      "nodeCount": 35
+      "nodeCount": 34
     },
     {
       "countryCode": "CH",
-      "nodeCount": 29
+      "nodeCount": 30
     },
     {
       "countryCode": "AU",
@@ -59,14 +59,14 @@
     },
     {
       "countryCode": "ES",
-      "nodeCount": 21
-    },
-    {
-      "countryCode": "HK",
-      "nodeCount": 17
+      "nodeCount": 20
     },
     {
       "countryCode": "VN",
+      "nodeCount": 18
+    },
+    {
+      "countryCode": "HK",
       "nodeCount": 17
     },
     {
@@ -79,14 +79,10 @@
     },
     {
       "countryCode": "SE",
-      "nodeCount": 13
+      "nodeCount": 14
     },
     {
       "countryCode": "BR",
-      "nodeCount": 12
-    },
-    {
-      "countryCode": "PK",
       "nodeCount": 12
     },
     {
@@ -94,8 +90,12 @@
       "nodeCount": 11
     },
     {
-      "countryCode": "GR",
-      "nodeCount": 10
+      "countryCode": "IN",
+      "nodeCount": 11
+    },
+    {
+      "countryCode": "PK",
+      "nodeCount": 11
     },
     {
       "countryCode": "PT",
