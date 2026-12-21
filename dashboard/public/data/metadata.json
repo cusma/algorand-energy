@@ -1,16 +1,16 @@
 {
-  "lastUpdate": "2026-12-20T07:39:56.626Z",
+  "lastUpdate": "2026-12-21T08:28:55.963Z",
   "dataFreshness": {
     "nodes": {
-      "lastSuccessfulFetch": "2026-12-20T07:39:56.626Z",
+      "lastSuccessfulFetch": "2026-12-21T08:28:55.963Z",
       "isStale": false
     },
     "carbonIntensity": {
-      "lastSuccessfulFetch": "2026-12-20T07:39:56.626Z",
+      "lastSuccessfulFetch": "2026-12-21T08:28:55.963Z",
       "isStale": false
     },
     "geographical": {
-      "lastSuccessfulFetch": "2026-12-20T07:39:56.626Z",
+      "lastSuccessfulFetch": "2026-12-21T08:28:55.963Z",
       "isStale": false
     }
   },
