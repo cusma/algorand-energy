@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T08:39:30.424Z",
+  "timestamp": "2026-12-26T08:14:14.848Z",
   "nodesByCountry": [
     {
       "countryCode": "US",
@@ -7,15 +7,15 @@
     },
     {
       "countryCode": "DE",
-      "nodeCount": 296
+      "nodeCount": 295
     },
     {
       "countryCode": "FR",
-      "nodeCount": 135
+      "nodeCount": 136
     },
     {
       "countryCode": "IE",
-      "nodeCount": 135
+      "nodeCount": 136
     },
     {
       "countryCode": "SG",
@@ -23,7 +23,7 @@
     },
     {
       "countryCode": "CA",
-      "nodeCount": 79
+      "nodeCount": 77
     },
     {
       "countryCode": "GB",
@@ -35,7 +35,7 @@
     },
     {
       "countryCode": "FI",
-      "nodeCount": 58
+      "nodeCount": 57
     },
     {
       "countryCode": "PL",
@@ -43,7 +43,7 @@
     },
     {
       "countryCode": "JP",
-      "nodeCount": 37
+      "nodeCount": 39
     },
     {
       "countryCode": "IT",
@@ -55,7 +55,7 @@
     },
     {
       "countryCode": "AU",
-      "nodeCount": 23
+      "nodeCount": 24
     },
     {
       "countryCode": "ES",
@@ -63,15 +63,11 @@
     },
     {
       "countryCode": "VN",
-      "nodeCount": 19
+      "nodeCount": 18
     },
     {
       "countryCode": "HK",
       "nodeCount": 17
-    },
-    {
-      "countryCode": "GR",
-      "nodeCount": 14
     },
     {
       "countryCode": "AT",
@@ -82,23 +78,27 @@
       "nodeCount": 13
     },
     {
-      "countryCode": "KR",
+      "countryCode": "BR",
       "nodeCount": 13
     },
     {
-      "countryCode": "BR",
-      "nodeCount": 12
+      "countryCode": "GR",
+      "nodeCount": 13
+    },
+    {
+      "countryCode": "KR",
+      "nodeCount": 13
     },
     {
       "countryCode": "SE",
       "nodeCount": 12
     },
     {
-      "countryCode": "PK",
+      "countryCode": "PT",
       "nodeCount": 11
     },
     {
-      "countryCode": "PT",
+      "countryCode": "RO",
       "nodeCount": 10
     }
   ],
