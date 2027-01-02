@@ -1,9 +1,9 @@
 {
-  "timestamp": "2027-01-01T09:22:57.599Z",
+  "timestamp": "2027-01-02T08:50:14.070Z",
   "nodesByCountry": [
     {
       "countryCode": "US",
-      "nodeCount": 1024
+      "nodeCount": 1046
     },
     {
       "countryCode": "DE",
@@ -11,27 +11,27 @@
     },
     {
       "countryCode": "FR",
-      "nodeCount": 138
+      "nodeCount": 137
     },
     {
       "countryCode": "IE",
-      "nodeCount": 135
+      "nodeCount": 137
     },
     {
       "countryCode": "SG",
-      "nodeCount": 87
+      "nodeCount": 88
     },
     {
       "countryCode": "GB",
-      "nodeCount": 79
+      "nodeCount": 78
     },
     {
       "countryCode": "CA",
-      "nodeCount": 76
+      "nodeCount": 77
     },
     {
       "countryCode": "NL",
-      "nodeCount": 69
+      "nodeCount": 71
     },
     {
       "countryCode": "FI",
@@ -39,15 +39,15 @@
     },
     {
       "countryCode": "PL",
-      "nodeCount": 51
+      "nodeCount": 50
     },
     {
       "countryCode": "JP",
-      "nodeCount": 39
+      "nodeCount": 40
     },
     {
       "countryCode": "IT",
-      "nodeCount": 34
+      "nodeCount": 35
     },
     {
       "countryCode": "CH",
@@ -55,7 +55,7 @@
     },
     {
       "countryCode": "AU",
-      "nodeCount": 24
+      "nodeCount": 23
     },
     {
       "countryCode": "ES",
@@ -67,18 +67,10 @@
     },
     {
       "countryCode": "HK",
-      "nodeCount": 17
-    },
-    {
-      "countryCode": "AT",
-      "nodeCount": 14
+      "nodeCount": 18
     },
     {
       "countryCode": "BE",
-      "nodeCount": 14
-    },
-    {
-      "countryCode": "GR",
       "nodeCount": 14
     },
     {
@@ -86,7 +78,15 @@
       "nodeCount": 14
     },
     {
+      "countryCode": "AT",
+      "nodeCount": 13
+    },
+    {
       "countryCode": "BR",
+      "nodeCount": 13
+    },
+    {
+      "countryCode": "GR",
       "nodeCount": 13
     },
     {
@@ -98,7 +98,7 @@
       "nodeCount": 11
     },
     {
-      "countryCode": "RO",
+      "countryCode": "PK",
       "nodeCount": 10
     }
   ],
